@@ -16,5 +16,7 @@ jobs:
           sudo apt-get install -y --no-install-recommends lua5.4 blender
       - name: Studio mock regression
         run: lua5.4 scripts/test_studio.lua
+      - name: UI layout and navigation mock
+        run: lua5.4 ui/test_ui.lua
       - name: Blender regression
         run: blender -b --factory-startup --disable-autoexec --python-exit-code 1 --python scripts/test_blender.py
