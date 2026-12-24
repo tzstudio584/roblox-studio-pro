@@ -6,6 +6,10 @@ A French-language skill for AI coding assistants working on Roblox experiences. 
 
 [Guide français](README.fr.md) · [Skill instructions](SKILL.md) · [Verification guide](references/verification.md) · [Security](SECURITY.md)
 
+## UI kit
+
+[Build a HUD and menus](ui/README.md) with the included Luau module and local demo. Includes Forest, Frost and Voxel themes, a preview shop, inventory, objectives and a theme selector. The shop does not process payments. Run `lua ui/test_ui.lua` for mock checks across seven viewport sizes.
+
 ## Run an audit
 
 **Roblox Studio** — Review [audit_studio.luau](scripts/audit_studio.luau), paste its contents into the Command Bar in Edit mode on a test place, and inspect Output. Do not ship it as a game script. It checks matching anchored blocks, Neon, invisible colliders, Bloom, shadow-casting lights and small fixed-size button candidates. Counts include stored templates. Some flags are intentional design choices.

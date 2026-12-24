@@ -2,6 +2,10 @@
 
 Ce skill aide un assistant à construire et tester un jeu Roblox. Les deux outils de contrôle fonctionnent aussi séparément. Ils lisent la scène sans corriger ni supprimer les objets.
 
+## Kit UI
+
+[Installer le HUD et les menus](ui/README.md) dans StarterGui. Trois styles sans néon, une boutique en aperçu, un inventaire, des objectifs et un sélecteur de thème. La démo fonctionne localement sans achat réel.
+
 ## Essayer en deux minutes
 
 1. Dans une place de test, créer un bloc ancré. Le dupliquer exactement au même endroit et appliquer Neon à une seule copie.

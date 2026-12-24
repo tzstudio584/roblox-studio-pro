@@ -1,6 +1,6 @@
 ---
 name: roblox-studio-pro
-description: Concevoir, construire, corriger ou tester des expériences Roblox Studio, maps, lobbys, personnages R6, assets Blender, textures, lighting, z-fighting, UI, VFX, combat, scripts Luau et performances mobiles. Utiliser aussi pour préparer un prompt Roblox, auditer une scène ou importer des modèles dans Studio.
+description: Concevoir, construire, corriger ou tester des expériences Roblox Studio, maps, lobbys, personnages R6, assets Blender, textures, lighting, z-fighting, UI, HUD, boutiques, inventaires, menus, VFX, combat, scripts Luau et performances mobiles. Utiliser aussi pour préparer un prompt Roblox, auditer une scène ou importer des modèles dans Studio.
 ---
 
 # Roblox Studio Pro
@@ -33,6 +33,7 @@ Livrer une expérience jouable, lisible depuis la caméra du joueur et cohérent
 | Construire une map ou corriger une scène vide | [Level design](references/level-design.md). Vérifier une boucle jouable et la vue au spawn. |
 | Textures, éclairage, z-fighting, accessoires | [Art](references/art.md) puis [contrôles](references/verification.md). Comparer les mêmes cadrages. |
 | Combat, économie, sauvegarde, achats | [Gameplay](references/gameplay.md) et [serveur](references/server.md). Démontrer les transitions et la résistance aux doublons. |
+| Interface, HUD, menus et boutons | [Kit UI](ui/README.md). Adapter les composants au thème et aux données du jeu. Tester zones sûres, focus, texte et retour. |
 | Animation, VFX, UI et contrôles | [Interaction](references/interaction.md). Vérifier au tactile et sans effets. |
 | Optimisation, audit ou livraison | [Vérification](references/verification.md). Comparer avant/après sur le même trajet. |
 
