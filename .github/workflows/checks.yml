@@ -1,0 +1,20 @@
+name: Checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - name: Install distribution packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends lua5.4 blender
+      - name: Studio mock regression
+        run: lua5.4 scripts/test_studio.lua
+      - name: Blender regression
+        run: blender -b --factory-startup --disable-autoexec --python-exit-code 1 --python scripts/test_blender.py
