@@ -1,0 +1,13 @@
+*.rbxl*
+*.rbxm*
+*.blend*
+*.fbx
+*.glb
+*.log
+*.zip
+*.pem
+*.key
+.env*
+__pycache__/
+.venv/
+reports/
